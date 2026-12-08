@@ -5,6 +5,6 @@
 
 <div align="center">
   <a href="https://skillicons.dev/icons?i=python,terraform,docker,linux,git,aws,postman&perline=7">
-    <img src="https://skillicons.dev/icons?i=aws,terraform,kubernetes,docker,linux,git,yaml,argocd&perline=7" alt="Skill Icons">
+    <img src="https://skillicons.dev/icons?i=aws,terraform,kubernetes,docker,linux,git,yaml&perline=7" alt="Skill Icons">
   </a>
 
